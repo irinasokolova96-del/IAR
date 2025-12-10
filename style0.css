@@ -1,0 +1,19 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html, body{
+    height: 100%;
+}
+body{
+    background-image: url(christmas3.png);
+    background-repeat: repeat;
+    color: aliceblue;
+}
+h1{
+    background-color: brown;
+}
+ol{
+    background-color: brown;
+}
